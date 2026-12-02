@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.formulario {
+    background-color: #f1f3f5;
+    border: 1px solid #d5dce2;
+    border-radius: 10px;
+    padding: 22px;
+    width: 265px;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+input {
+    height: 30px;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+button {
+    background-color: #e94b27;
+    color: rgb(2, 2, 2);
+    border: none;
+    border-radius: 5px;
+    padding: 12px 38px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #c93b1c;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+a { text-align: start;}
+
+body{text-align: center;
+background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExemZuY3JjMjA3bDR3bHBibGE1MG9vdnozanU0NnpmZmprd281aTkyaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RHIKETUlUINYvV7CAO/giphy.webp");
+background-repeat: no-repeat;
+background-position: center;
+ background-size: cover;
+}
+
+a{ background-color: #d5dce2;}
